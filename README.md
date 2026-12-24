@@ -1,39 +1,43 @@
-# 👋 Olá! Seja bem-vindo ao meu perfil!  
+<a href="https://junior-barbosa.vercel.app">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/JuniorBarbosa43/JuniorBarbosa43/main/imagens/topo-escuro.png">
+    <img src="https://raw.githubusercontent.com/JuniorBarbosa43/JuniorBarbosa43/main/imagens/topo-claro.png" width="100%" alt="Junior Barbosa. Meço o funil de ponta a ponta e construo o que falta nele.">
+  </picture>
+</a>
 
-Sou um profissional com experiência em **desenvolvimento de software** e **marketing digital**, combinando habilidades técnicas e estratégicas para criar soluções eficientes. Tenho conhecimento em **Java, C, JavaScript, HTML, CSS, PHP e bancos de dados**, o que me permite atuar tanto no **back-end** quanto no **front-end**.  
+**Growth, dados e desenvolvimento.** Vim do marketing e hoje construo os sistemas que levam o lead do anúncio à venda.
 
-Além disso, minha trajetória no **marketing digital** fortaleceu minha capacidade de análise de dados, segmentação estratégica e comunicação eficaz, habilidades que aplico na resolução de problemas e no suporte a usuários.  
+[Portfólio](https://junior-barbosa.vercel.app) · [PipeGOps](https://pipegops.com) · [LinkedIn](https://www.linkedin.com/in/andersonbarbosajr) · [Currículo](https://junior-barbosa.vercel.app/curriculo)
 
-Atualmente, busco sempre aprimorar minhas habilidades e contribuir para projetos inovadores!  
+## PipeGOps, o SaaS que fundei
 
-📊 **Linguagens mais usadas:**  
-<p>
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=JuniorBarbosa43&layout=compact&hide=html&cache_seconds=86400" />
-</p>
----
+<a href="https://pipegops.com"><img src="https://raw.githubusercontent.com/JuniorBarbosa43/JuniorBarbosa43/main/imagens/pipegops.png" width="100%" alt="Tela do PipeGOps com uma campanha pausada, esperando o ok, ao lado do mascote GOps."></a>
 
-## 🚀 **Linguagens e Tecnologias**
-  
-### 📌 **Linguagens de Programação & Front-end**  
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=java&logoColor=white)
-![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)  
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+Você descreve o negócio, a IA monta o plano e a campanha e explica cada escolha. A campanha sobe pausada na Meta e espera o seu ok. Depois, o funil mostra qual anúncio virou venda.
 
-### 🛠 **Banco de Dados & Ferramentas**
-![MySQL](https://img.shields.io/badge/MySQL-005C84?style=for-the-badge&logo=mysql&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
+No ar para o público desde junho de 2026. Feito com `Next.js` `TypeScript` `Drizzle` `PostgreSQL` `Stripe` `Gemini` `Sentry`
 
-### 📈 **Ferramentas de Marketing Digital, BI & CRM**
-![Google Analytics](https://img.shields.io/badge/Google%20Analytics-E37400?style=for-the-badge&logo=google-analytics&logoColor=white)
-![Google Ads](https://img.shields.io/badge/Google%20Ads-4285F4?style=for-the-badge&logo=googleads&logoColor=white)
-![Facebook Ads](https://img.shields.io/badge/Facebook%20Ads-1877F2?style=for-the-badge&logo=facebook&logoColor=white)
-![Power BI](https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
-![RD Station](https://img.shields.io/badge/RD%20Station-3659B5?style=for-the-badge&logoColor=white)
+## Outros sistemas em produção
 
----
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <img src="https://raw.githubusercontent.com/JuniorBarbosa43/JuniorBarbosa43/main/imagens/hotel.png" width="100%" alt="Desenho de um hotel com janelas acesas e apagadas."><br><br>
+      <p>Reservas, hóspedes e mapa de ocupação. A recepção vê na hora qual quarto está livre.</p>
+      <p><code>Next.js</code> <code>Prisma</code> <code>Clerk</code> <code>Playwright</code></p>
+    </td>
+    <td width="50%" valign="top">
+      <img src="https://raw.githubusercontent.com/JuniorBarbosa43/JuniorBarbosa43/main/imagens/kanban.png" width="100%" alt="Desenho de um quadro de tarefas com um robô movendo um cartão."><br><br>
+      <p>Pedidos entre setores num quadro só. Um servidor MCP com 22 ferramentas deixa a IA criar e mover pedidos.</p>
+      <p><code>Next.js</code> <code>Drizzle</code> <code>Clerk</code> <code>MCP</code></p>
+    </td>
+  </tr>
+</table>
 
-🚀 **Vamos conectar?**  
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-000?style=for-the-badge&logo=linkedin&logoColor=0A66C2)](https://www.linkedin.com/in/andersonbarbosajr/)  
+## O que mais eu faço
+
+- **Dados:** base única de clientes, integração com ERP e sistema de vendas, cargas agendadas.
+- **Growth e CRM:** funil, tráfego pago, automação de atendimento e medição do clique à venda.
+- **Sites:** institucionais e com venda integrada, do desenho ao ar.
+
+Quase tudo o que escrevo fica em repositórios privados, de empresas e de produto. Quer ver algum por dentro? [Me chame no LinkedIn](https://www.linkedin.com/in/andersonbarbosajr).
