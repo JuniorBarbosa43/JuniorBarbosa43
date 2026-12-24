@@ -1,4 +1,4 @@
-<a href="https://junior-barbosa.vercel.app">
+<a href="https://juniorbarbosa.dev">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/JuniorBarbosa43/JuniorBarbosa43/main/imagens/topo-escuro.png">
     <img src="https://raw.githubusercontent.com/JuniorBarbosa43/JuniorBarbosa43/main/imagens/topo-claro.png" width="100%" alt="Junior Barbosa. Meço o funil de ponta a ponta e construo o que falta nele.">
@@ -7,7 +7,7 @@
 
 **Growth, dados e desenvolvimento.** Vim do marketing e hoje construo os sistemas que levam o lead do anúncio à venda.
 
-[Portfólio](https://junior-barbosa.vercel.app) · [PipeGOps](https://pipegops.com) · [LinkedIn](https://www.linkedin.com/in/andersonbarbosajr) · [Currículo](https://junior-barbosa.vercel.app/curriculo)
+[Portfólio](https://juniorbarbosa.dev) · [PipeGOps](https://pipegops.com) · [LinkedIn](https://www.linkedin.com/in/andersonbarbosajr) · [Currículo](https://juniorbarbosa.dev/curriculo)
 
 ## PipeGOps, o SaaS que fundei
 
